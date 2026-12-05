@@ -1,6 +1,6 @@
 import envelopeVideo from "./assets/video.mp4";
 import floralCrest from "./assets/elements/kolekcija_2/ornament_01.png";
-import goldCorner from "./assets/elements/kolekcija_2/ornament_07.png";
+import goldCorner from "./assets/elements/kolekcija_2/ornament_08.png";
 import goldBranch from "./assets/elements/kolekcija_2/ornament_13.png";
 import ivoryBranch from "./assets/elements/kolekcija_1/ornament_01.png";
 import ivoryWreath from "./assets/elements/kolekcija_1/ornament_02.png";
